@@ -4,7 +4,7 @@ import React from "react";
 
 export const BuiltForCreator = () => {
   return (
-    // Main Container with Background Gradient
+   
     <div className="w-full min-h-screen relative overflow-hidden text-white bg-[#150011] font-sans selection:bg-[#E53E7F] selection:text-white">
       <div className="absolute top-[-10%] left-[-10%] w-[40vw] h-[40vw] bg-[#590038] rounded-full blur-[120px] opacity-40 pointer-events-none"></div>
       <div className="absolute top-[20%] right-[-10%] w-[35vw] h-[35vw] bg-[#4a1038] rounded-full blur-[100px] opacity-30 pointer-events-none"></div>
@@ -12,7 +12,7 @@ export const BuiltForCreator = () => {
       <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-10 pointer-events-none"></div>
       <div className="max-w-6xl w-full z-10 mx-auto pt-24 px-4 relative flex flex-col items-center">
         
-        {/* Badge */}
+    
         <div className="mb-8">
           <span className="text-[10px] md:text-xs uppercase tracking-[0.2em] font-bold px-4 py-1.5 rounded-full text-gray-200 bg-white/5 backdrop-blur-md border border-white/10 shadow-[0_0_15px_rgba(255,255,255,0.1)]">
             BUILD FOR YOU

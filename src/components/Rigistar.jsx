@@ -48,14 +48,25 @@ const Rigistar = () => {
             </p>
           </div>
         </div>
-        <div className="hidden lg:flex w-7/12 relative items-center justify-center">
-          <Image
-            src="/s1.png"
-            alt="Background Image"
-            fill
-            className="object-cover w-full h-full absolute top-0 left-0"
-          />
-        </div>
+       <div className="hidden lg:flex w-7/12 relative">
+                 <div className="relative w-full h-[700px]">
+  <Image
+    src="/1.png"
+    alt="Background"
+    fill
+    className="object-cover rounded-r-lg"
+  />
+
+  <div
+    className="absolute text-white opacity-100 text-right font-normal text-[24px] leading-[120%] top-[32px] left-[285px] pr-20 w-[400px] flex flex-col"
+  >
+    Browse thousands of properties to buy, sell, or rent
+    with trusted agents.
+  </div>
+</div>
+
+               </div>
+       
 
       </div>
     </div>

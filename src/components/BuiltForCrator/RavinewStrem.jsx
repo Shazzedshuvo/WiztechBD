@@ -51,7 +51,7 @@ export const RavinewStrem = () => {
         </p>
       </div>
 
-      {/* Navigation  */}
+  
       <div className="mt-12 w-full max-w-[1000px] overflow-x-auto no-scrollbar px-4">
         <div className="bg-white border border-gray-200 rounded-full p-2 flex items-center justify-between min-w-max shadow-sm mx-auto">
           {navItems.map((item, idx) => (
@@ -73,7 +73,7 @@ export const RavinewStrem = () => {
       <div className="mt-12 w-full max-w-[1240px] px-4">
         <div className="relative w-full min-h-[550px] bg-[#5D2E46] rounded-[40px] md:rounded-tl-[200px] md:rounded-bl-[200px] md:rounded-tr-[50px] md:rounded-br-[50px] overflow-hidden flex flex-col md:flex-row shadow-2xl">
           
-          {/* Left Content */}
+      
           <div className="flex-1 p-10 md:pl-32 md:pr-10 flex flex-col justify-center gap-6 text-white z-10">
             <h2 className="text-3xl md:text-4xl font-bold">Courses</h2>
             <p className="text-base md:text-lg text-gray-200 leading-relaxed max-w-md">
@@ -86,7 +86,7 @@ export const RavinewStrem = () => {
             </button>
           </div>
 
-          {/* Right Image Section */}
+          
           <div className="relative flex-1 h-[400px] md:h-auto overflow-hidden">
             <div className="absolute inset-0 md:left-[-50px] bg-[#5D2E46] z-0"></div>
             <div className="relative h-full w-full md:rounded-tl-[200px] md:rounded-bl-[200px] overflow-hidden border-l-8 border-[#724059]">

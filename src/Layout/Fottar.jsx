@@ -12,7 +12,7 @@ const GradientTitle = ({ text }) => (
       tracking-wider 
       text-center 
       p-0 
-      m-0
+      m-0 
       bg-clip-text 
       text-transparent
     "
